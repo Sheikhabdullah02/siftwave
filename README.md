@@ -1,4 +1,4 @@
-# Siftwave
+# Siftwave: FIR filter design in MATLAB and C
 
 Designs digital filters in MATLAB, cleans a noisy signal with one, then runs the same filter in plain C.
 
